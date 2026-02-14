@@ -1,0 +1,89 @@
+# Visual Servoing Configuration
+
+# Camera parameters
+camera:
+  fx: 500.0
+  fy: 500.0
+  cx: 320.0
+  cy: 240.0
+  width: 640
+  height: 480
+  dist_coeffs: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+# Image-Based Visual Servoing parameters
+ibvs:
+  gain: 0.1
+  max_velocity: 0.5
+  convergence_threshold: 5.0
+  interaction_matrix_damping: 0.01
+
+# Position-Based Visual Servoing parameters
+pbvs:
+  gain_translation: 0.5
+  gain_rotation: 0.5
+  max_velocity: 0.5
+  convergence_threshold_translation: 0.01
+  convergence_threshold_rotation: 0.01
+
+# Feature detection parameters
+feature_detection:
+  method: "shi_tomasi"  # harris, shi_tomasi, orb, sift
+  max_features: 100
+  quality_level: 0.01
+  min_distance: 10
+
+# Feature tracking parameters
+feature_tracking:
+  max_corners: 100
+  quality_level: 0.01
+  min_distance: 10
+  block_size: 3
+  win_size: [15, 15]
+  max_level: 2
+
+# Color-based detection parameters
+color_detection:
+  lower_hsv: [30, 50, 50]
+  upper_hsv: [90, 255, 255]
+  min_area: 100
+  max_area: 10000
+
+# Evaluation parameters
+evaluation:
+  position_tolerance: 0.01
+  orientation_tolerance: 0.1
+  feature_tolerance: 5.0
+  convergence_timeout: 30.0
+
+# Robot parameters
+robot:
+  type: "6dof_arm"  # 6dof_arm, differential_drive
+  joint_limits:
+    - [-3.14, 3.14]
+    - [-1.57, 1.57]
+    - [-3.14, 3.14]
+    - [-3.14, 3.14]
+    - [-1.57, 1.57]
+    - [-3.14, 3.14]
+
+# Simulation parameters
+simulation:
+  dt: 0.1
+  max_iterations: 1000
+  visualization: true
+  save_data: true
+  data_path: "data/simulations/"
+
+# Safety parameters
+safety:
+  max_velocity: 0.5
+  max_acceleration: 1.0
+  emergency_stop_enabled: true
+  collision_detection: false
+  workspace_limits:
+    x_min: -1.0
+    x_max: 1.0
+    y_min: -1.0
+    y_max: 1.0
+    z_min: 0.0
+    z_max: 1.0

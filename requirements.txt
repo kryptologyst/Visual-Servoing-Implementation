@@ -1,0 +1,53 @@
+# Core dependencies
+numpy>=1.24.0
+opencv-python>=4.8.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+scikit-image>=0.21.0
+
+# Robotics frameworks
+rclpy>=3.3.0
+tf2-ros>=0.25.0
+geometry-msgs>=4.2.0
+sensor-msgs>=4.2.0
+std-msgs>=4.2.0
+visualization-msgs>=4.2.0
+
+# Kinematics and dynamics
+pinocchio>=2.6.0
+pykdl>=0.0.1
+numpy-quaternion>=0.0.0
+
+# Simulation
+gazebo-ros-pkgs>=3.6.0
+gazebo-ros2-control>=3.6.0
+joint-state-publisher>=2.2.0
+robot-state-publisher>=3.0.0
+
+# Machine learning (optional)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Visualization and demos
+streamlit>=1.25.0
+plotly>=5.15.0
+rviz2>=12.0.0
+
+# Development tools
+black>=23.0.0
+ruff>=0.0.280
+mypy>=1.5.0
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Configuration
+pyyaml>=6.0
+omegaconf>=2.3.0
+hydra-core>=1.3.0
+
+# Logging and monitoring
+tensorboard>=2.13.0
+wandb>=0.15.0
+
+# Type hints
+typing-extensions>=4.7.0
